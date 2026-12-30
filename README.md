@@ -2,7 +2,7 @@
 
 **Full-Stack & AI Engineer · Applied AI & LLM Systems**
 
-[Portfolio](https://portfolio-website-eight-xi-60.vercel.app) · [LinkedIn](https://www.linkedin.com/in/devfelipeassis/) · [Email](mailto:devfelipeassis@gmail.com) · São Luís, Brazil · Open to remote roles worldwide
+[Portfolio](https://portfolio-website-eight-xi-60.vercel.app) · [LinkedIn](https://www.linkedin.com/in/devfelipeassis/) · [Email](mailto:devfelipeassis@gmail.com) · Brazil · Open to remote roles worldwide
 
 I build web applications and LLM systems that help teams make decisions and act on their data. I work primarily with **Node.js and TypeScript** for APIs, **React and Next.js** for interfaces, and **Python** for AI workflows. Since 2022, I’ve worked directly with teams to bring their software from idea to production.
 
